@@ -8,7 +8,7 @@
 
 Plan, ping and follow the op without ever alt-tabbing.
 
-[![Download](https://img.shields.io/badge/Download-Latest%20Release-black?style=for-the-badge&logo=windows)](https://github.com/Zeenorox/TacMap-Overlay-Releases/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Latest%20Release-black?style=for-the-badge&logo=windows)](https://github.com/Zeenorox/Blackout-TacMap-Overlay/releases/tag/v1.0.0)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-black?style=for-the-badge)
 ![Made by](https://img.shields.io/badge/Made%20by-Zeenorox-black?style=for-the-badge)
 
